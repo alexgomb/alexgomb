@@ -1,7 +1,7 @@
 <div align="center">
 
 # Alejandro Gombau (Alex)
-**MSc in Biotechnology, Bioengineering & Bioinformatics · Computational Biology**
+**MSc in Biotechnology, Bioengineering & Bioinformatics**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alejandro_Gombau-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/alejandro-gombau-garcía-557826189)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.es/citations?user=tgKfdbUAAAAJ&hl=es)
