@@ -1,40 +1,37 @@
-<img src="https://github.com/alexgomb/alexgomb/blob/main/banner_alexgomb.png" alt="Alejandro Gombau Banner" width="100%" />
-<h2 align="center">👋 Hi there! I'm Alejandro Gombau (Alex)</h2>
+<div align="center">
 
-<p align="center">
+# Alejandro Gombau (Alex)
+**MSc in Biotechnology, Bioengineering & Bioinformatics · Computational Biology**
 
-👨‍💻 MSc in Biotechnology and Bioengineering with a strong focus on computational biology and bioinformatics. I am currently contributing to projects that merge academic and industrial research to advance innovation in gene therapy. 
-    
-💻🧬 As a motivated professional with experience in laboratory research, I am currently switching my focus to leveraging computational tools to solve complex biological problems.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alejandro_Gombau-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/alejandro-gombau-garcía-557826189)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.es/citations?user=tgKfdbUAAAAJ&hl=es)
 
-📊 I am passionate about applying data-driven approaches to biotechnology, with a growing expertise in programming (Python, R) and tools for data analysis, visualization, and reproducible research. 
-
-🎯 My goal is to bridge the gap between experimental biology and computational innovation to drive impactful discoveries.
-</p>
+</div>
 
 ---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/alejandro-gombau-garcía-557826189" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="alejandro-gombau-garcía-557826189" height="30" width="40" />
-</a>
-</p>
+### About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.svgrepo.com/show/353478/bash-icon.svg" alt="bash" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.r-project.org/Rlogo.png" alt="R" width="40" height="40"/> 
-  </a> 
-</p>
+MSc in Biotechnology, Bioengineering, and Bioinformatics bridging experimental laboratory research and computational innovation to advance **gene therapy** and translational biomedicine. Building on a solid wet-lab foundation, I focus on applying computational tools and data-driven approaches, including **biomedical image analysis** and **reproducible pipelines**, to solve complex biological problems and drive impactful discoveries.
 
+---
 
+### Tech Stack & Tools
+
+**Languages**  
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**Bioinformatics & Data Science**  
+![Bioconductor](https://img.shields.io/badge/Bioconductor-1E90FF?style=flat-square)
+![Seurat](https://img.shields.io/badge/Seurat-scRNA--seq-008080?style=flat-square)
+![DESeq2](https://img.shields.io/badge/DESeq2-RNA--seq-5C4EE5?style=flat-square)
+![R Shiny](https://img.shields.io/badge/R_Shiny-007BC2?style=flat-square&logo=r&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Reproducibility & Environment**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
