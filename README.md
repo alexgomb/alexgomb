@@ -1,7 +1,12 @@
 <div align="center">
 
-# Alejandro Gombau (Alex)
-**MSc in Biotechnology, Bioengineering & Bioinformatics**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Alejandro Gombau (Alex) - MSc in Biotechnology, Bioengineering &amp; Bioinformatics" src="./assets/header-light.svg" width="100%" />
+</picture>
+
+<br /><br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alejandro_Gombau-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/alejandro-gombau-garcía-557826189)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.es/citations?user=tgKfdbUAAAAJ&hl=es)
